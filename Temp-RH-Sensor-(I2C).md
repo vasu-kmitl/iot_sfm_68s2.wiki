@@ -1,8 +1,8 @@
 https://www.allnewstep.com/product/2321
 
-
-
-
+* ต่อ sensor เข้ากับ pin I2C
+* โหลด I2C Scanner แล้วรันเพื่อหา Address
+* ทดลองโปรแกรมนี้
 ```
 #include <Wire.h>
 
